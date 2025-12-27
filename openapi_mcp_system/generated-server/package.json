@@ -1,0 +1,8 @@
+{
+  "name": "pizza-mcp-server",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.6.0"
+  }
+}

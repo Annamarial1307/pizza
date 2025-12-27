@@ -1,0 +1,12 @@
+{
+    "name": "openapi-to-mcp-generator",
+    "version": "1.0.0",
+    "description": "Generates an MCP server from an OpenAPI 3.0 spec",
+    "main": "generator.js",
+    "scripts": {
+        "start": "node generator.js"
+    },
+    "dependencies": {
+        "js-yaml": "^4.1.0"
+    }
+}
