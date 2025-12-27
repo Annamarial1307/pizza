@@ -11,13 +11,11 @@ This project demonstrates the automatic conversion of an OpenAPI spec to an MCP 
     - `scheduling_agent.js`: Connects to Calendar MCP.
     - `orchestrator.js`: Main entry point.
 
-## How to Run
 
-### Prerequisite
-Node.js installed.
+
 
 ### 1. Build the Server
-(Already done, but to reproduce):
+
 ```bash
 cd openapi_mcp_system
 npm install
@@ -38,3 +36,4 @@ node orchestrator.js "I want to order a Margherita"
 - **Model Context Protocol (MCP)**: For standardizing tool exposure.
 - **Node.js**: Runtime.
 - **OpenAPI 3.0**: Source of truth for the API.
+
